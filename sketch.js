@@ -2,7 +2,7 @@ let bob
 let anchor
 let rl=200
 let velocity
-let  k= 0.01 
+let  k= 0.09
 let gravity
 
 function setup() {
